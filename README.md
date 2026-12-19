@@ -1,6 +1,6 @@
-[![make.fun bounty](https://make.fun/badge/bounty/boost-x-daily-20261219-2000.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000)
-[![make.fun entry](https://make.fun/badge/entry/boost-x-daily-20261219-2000/hthxdf/makefun-boost-x-20261219.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000)
-[![make.fun leaderboard](https://make.fun/badge/leaderboard/boost-x-daily-20261219-2000.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000/leaderboard)
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261219-2000.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000)
+[![make.fun rank](https://make.fun/badge/boost-x-daily-20261219-2000/hthxdf/makefun-boost-x-20261219/rank.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000/leaderboard)
+[![make.fun reward](https://make.fun/badge/boost-x-daily-20261219-2000/hthxdf/makefun-boost-x-20261219/reward.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000)
 
 # Boost make.fun posts on X — entry
 
